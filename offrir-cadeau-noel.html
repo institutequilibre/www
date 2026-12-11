@@ -139,13 +139,13 @@ font-size:.8rem;
 .hero{
 background:
 linear-gradient(
-rgba(38,47,48,.55),
-rgba(38,47,48,.75)
+rgba(38,47,48,.45),
+rgba(38,47,48,.62)
 ),
 url("images/bon-cadeau.webp")
 center center / cover;
 color:#fff;
-min-height:720px;
+min-height:620px;
 display:grid;
 place-items:center;
 text-align:center;
@@ -165,6 +165,12 @@ margin:1.5rem auto 2rem;
 font-size:1.15rem;
 }
 
+  .testimonial strong{
+display:block;
+margin-top:1rem;
+color:#f4b400;
+font-size:1.2rem;
+}
 .actions{
 display:flex;
 gap:1rem;
@@ -239,7 +245,11 @@ font-size:1.5rem;
 color:var(--sage-d);
 margin-bottom:.3rem;
 }
-
+  
+.idea.testimonial{
+border-left:4px solid var(--gold);
+background:#fffdf8;
+}
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
@@ -249,11 +259,15 @@ margin-top:2rem;
 
 .idea{
 background:#fff;
-padding:2rem;
+padding:1.6rem;
 border-radius:20px;
 box-shadow:0 5px 15px rgba(0,0,0,.05);
 }
 
+  .idea p{
+margin-top:.8rem;
+}
+  
 .price{
 font-size:2rem;
 color:var(--sage-d);
@@ -270,8 +284,8 @@ background:var(--cream);
 @media(max-width:600px){
 
 .hero{
-min-height:auto;
-padding:6rem 1rem 3rem;
+min-height:520px;
+padding:5rem 1rem 2.5rem;
 }
 
 .actions .btn{
@@ -513,22 +527,19 @@ Pourquoi ce cadeau plaît autant ?
 
 <div class="grid">
 
-<div class="idea">
-<p>
+<div class="idea testimonial"><p>
 "Un moment exceptionnel. On m'a offert ce bon cadeau à Noël et j'ai adoré l'expérience."
 </p>
 <strong>★★★★★</strong>
 </div>
 
-<div class="idea">
-<p>
+<div class="idea testimonial"><p>
 "Un institut chaleureux et très professionnel. Le cadeau parfait à offrir."
 </p>
 <strong>★★★★★</strong>
 </div>
 
-<div class="idea">
-<p>
+<div class="idea testimonial"><p>
 "Une vraie parenthèse de détente. J'ai déjà demandé un autre bon cadeau pour l'année prochaine."
 </p>
 <strong>★★★★★</strong>
@@ -716,17 +727,21 @@ Au cœur du Naturopôle de Toulouges, dans un espace chaleureux entièrement ré
 
 <div style="text-align:center;margin-top:3rem;">
 
-<a
-href="https://share.google/BgqpHiEWUVIyXNBQk"
-target="_blank"
+<div
 style="
 display:inline-block;
 padding:1rem 1.5rem;
 background:#fff;
 border-radius:999px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+">
+
+<a
+href="https://share.google/BgqpHiEWUVIyXNBQk"
+target="_blank"
+style="
 text-decoration:none;
 color:inherit;
-box-shadow:0 10px 30px rgba(0,0,0,.08);
 ">
 
 <strong style="font-size:1.4rem;">
@@ -741,6 +756,11 @@ Basé sur les avis Google de nos clientes et clients
 
 </a>
 
+<p style="margin-top:1rem;">
+Le cadeau préféré de celles et ceux qui souhaitent offrir une véritable expérience bien-être.
+</p>
+
+</div>
 </div>
 
 </div>
