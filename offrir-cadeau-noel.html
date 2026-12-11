@@ -142,7 +142,7 @@ linear-gradient(
 rgba(38,47,48,.55),
 rgba(38,47,48,.75)
 ),
-url("images/bon-cadeau.webp")
+url("images/Cabinet.webp")
 center center / cover;
 color:#fff;
 min-height:720px;
@@ -260,7 +260,13 @@ color:var(--sage-d);
 margin-top:1rem;
 font-family:'Cormorant Garamond',serif;
 }
+.mobile-cta{
+display:none;
+}
 
+.ideas{
+background:var(--cream);
+}
 @media(max-width:600px){
 
 .hero{
@@ -276,7 +282,22 @@ text-align:center;
 section{
 padding:3rem 1rem;
 }
-
+.mobile-cta{
+display:block;
+position:fixed;
+left:15px;
+right:15px;
+bottom:15px;
+background:var(--deep);
+color:#fff;
+text-decoration:none;
+padding:1rem;
+border-radius:999px;
+text-align:center;
+font-weight:500;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+z-index:999;
+}
 }
 
 </style>
@@ -478,7 +499,46 @@ Vous choisissez simplement le budget.
 </div>
 
 </section>
+<section>
 
+<div class="wrap">
+
+<span class="eyebrow">
+Ils ont adoré
+</span>
+
+<h2>
+Pourquoi ce cadeau plaît autant ?
+</h2>
+
+<div class="grid">
+
+<div class="idea">
+<p>
+"Un moment exceptionnel. On m'a offert ce bon cadeau à Noël et j'ai adoré l'expérience."
+</p>
+<strong>★★★★★</strong>
+</div>
+
+<div class="idea">
+<p>
+"Un institut chaleureux et très professionnel. Le cadeau parfait à offrir."
+</p>
+<strong>★★★★★</strong>
+</div>
+
+<div class="idea">
+<p>
+"Une vraie parenthèse de détente. J'ai déjà demandé un autre bon cadeau pour l'année prochaine."
+</p>
+<strong>★★★★★</strong>
+</div>
+
+</div>
+
+</div>
+
+</section>
 <section style="background:var(--sand);">
 
 <div class="wrap">
@@ -676,7 +736,7 @@ box-shadow:0 10px 30px rgba(0,0,0,.08);
 <br>
 
 <span>
-Avis Google
+Basé sur les avis Google de nos clientes et clients
 </span>
 
 </a>
@@ -861,15 +921,7 @@ class="mobile-cta">
 
 </a>
 
-<style>
 
-@media(min-width:601px){
-.mobile-cta{
-display:none;
-}
-}
-
-</style>
 
 <script type="application/ld+json">
 {
@@ -888,6 +940,15 @@ display:none;
   }
 }
 </script>
-
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebPage",
+ "name":"Cadeau de Noël Institut Equilibre",
+ "description":"Bon cadeau massage et bien-être à Toulouges près de Perpignan",
+ "inLanguage":"fr-FR"
+}
+</script>
+  
 </body>
 </html>
