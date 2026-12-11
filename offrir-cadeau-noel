@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadeau de Noël bien-être à Toulouges | Institut Equilibre</title>
+
+<meta name="description" content="Pour Noël, offrez un moment de bien-être : massage, soin visage ou rituel du corps à l'Institut Equilibre de Toulouges, près de Perpignan.">
+
+<meta name="theme-color" content="#4a6759">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Offrez un cadeau de Noël bien-être">
+<meta property="og:description" content="Le cadeau qui offre du temps, du calme et de la détente.">
+<meta property="og:image" content="images/noel-partage.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--sage:#80afa9;
+--sage-d:#4f857d;
+--deep:#39524f;
+--gold:#d7b46a;
+--cream:#f7f3ed;
+--sand:#ebe6de;
+--ink:#2b3836;
+--r:20px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+font-family:Inter,sans-serif;
+font-weight:300;
+background:var(--cream);
+color:var(--ink);
+line-height:1.65;
+}
+
+h1,h2,h3{
+font-family:'Cormorant Garamond',serif;
+font-weight:500;
+line-height:1.15;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+section{
+padding:clamp(3.5rem,8vw,6rem) 1.5rem;
+}
+
+.wrap{
+max-width:1050px;
+margin:auto;
+}
+
+.eyebrow{
+text-transform:uppercase;
+letter-spacing:.18em;
+font-size:.75rem;
+font-weight:500;
+color:var(--gold);
+margin-bottom:.8rem;
+display:block;
+}
+
+.btn{
+display:inline-block;
+padding:.95rem 1.8rem;
+border-radius:999px;
+text-decoration:none;
+transition:.25s;
+font-weight:400;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.btn.light{
+background:#fff;
+color:var(--deep);
+}
+
+.btn.ghost{
+border:1px solid #fff;
+color:#fff;
+background:transparent;
+}
+
+.btn.big{
+padding:1.1rem 2.2rem;
+font-size:1.05rem;
+}
+
+/* HEADER */
+
+.top{
+position:absolute;
+top:0;
+left:0;
+right:0;
+padding:1.2rem 1.5rem;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:10;
+}
+
+.top a{
+text-decoration:none;
+color:#fff;
+}
+
+.brand{
+letter-spacing:.25em;
+text-transform:uppercase;
+font-size:.8rem;
+}
+
+/* HERO */
+
+.hero{
+min-height:720px;
+display:grid;
+place-items:center;
+text-align:center;
+padding:7rem 1.5rem 4rem;
+color:#fff;
+
+background:
+linear-gradient(
+rgba(38,60,54,.72),
+rgba(29,41,39,.88)
+),
+url("images/noel-spa.webp") center/cover;
+}
+
+.hero h1{
+font-size:clamp(2.8rem,8vw,5rem);
+font-style:italic;
+margin-bottom:1rem;
+}
+
+.hero p{
+max-width:650px;
+margin:0 auto 2rem;
+font-size:1.15rem;
+}
+
+.actions{
+display:flex;
+gap:1rem;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.hero small{
+display:block;
+margin-top:1.5rem;
+opacity:.85;
+}
+
+/* AVANTAGES */
+
+.perks{
+background:#fff;
+padding:2rem 1.5rem;
+}
+
+.perks ul{
+list-style:none;
+max-width:1050px;
+margin:auto;
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+gap:1.5rem;
+text-align:center;
+}
+
+.perks b{
+display:block;
+font-family:'Cormorant Garamond',serif;
+font-size:1.4rem;
+color:var(--sage-d);
+margin-bottom:.25rem;
+}
+
+/* IDEES */
+
+.ideas .grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(230px,1fr));
+gap:1.2rem;
+margin-top:2rem;
+}
+
+.idea{
+background:#fff;
+border-radius:var(--r);
+padding:2rem;
+transition:.25s;
+}
+
+.idea:hover{
+transform:translateY(-4px);
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.idea h3{
+font-size:1.6rem;
+}
+
+.idea p{
+margin:.8rem 0;
+font-size:.95rem;
+}
+
+.price{
+font-size:2rem;
+font-family:'Cormorant Garamond',serif;
+color:var(--sage-d);
+}
+
+.note{
+text-align:center;
+margin-top:2rem;
+opacity:.75;
+}
+
+/* WAYS */
+
+.ways{
+background:var(--sand);
+}
+
+.ways .grid{
+display:grid;
+gap:1.2rem;
+margin-top:2rem;
+}
+
+@media(min-width:800px){
+.ways .grid{
+grid-template-columns:1.4fr 1fr 1fr;
+}
+}
+
+.way{
+background:#fff;
+border-radius:var(--r);
+padding:2rem;
+}
+
+.way.main{
+background:var(--deep);
+color:#fff;
+}
+
+.tag{
+display:inline-block;
+padding:.35rem .8rem;
+border-radius:99px;
+font-size:.7rem;
+font-weight:500;
+text-transform:uppercase;
+letter-spacing:.1em;
+margin-bottom:1rem;
+}
+
+.way.main .tag{
+background:var(--gold);
+color:var(--deep);
+}
+
+.way:not(.main) .tag{
+background:#e8e8e8;
+}
+
+.way h3{
+margin-bottom:.7rem;
+font-size:1.6rem;
+}
+
+.way p{
+margin-bottom:1.2rem;
+}
+
+/* CONFIANCE */
+
+.trust .wrap{
+display:grid;
+gap:3rem;
+align-items:center;
+}
+
+@media(min-width:800px){
+.trust .wrap{
+grid-template-columns:1fr 1fr;
+}
+}
+
+.trust img{
+border-radius:var(--r);
+aspect-ratio:4/3;
+object-fit:cover;
+}
+
+.reviews{
+display:inline-flex;
+align-items:center;
+gap:.8rem;
+padding:1rem 1.4rem;
+background:#fff;
+border-radius:999px;
+text-decoration:none;
+color:inherit;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+margin-top:1rem;
+}
+
+.stars{
+color:#fbbc05;
+}
+
+/* CTA FINAL */
+
+.final{
+background:
+linear-gradient(
+135deg,
+#486158,
+#67806b
+);
+color:#fff;
+text-align:center;
+}
+
+.final p{
+max-width:550px;
+margin:0 auto 2rem;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:2rem 1rem 5rem;
+font-size:.8rem;
+opacity:.65;
+}
+
+.sticky{
+display:none;
+}
+
+@media(max-width:600px){
+
+.hero{
+min-height:0;
+padding:6rem 1rem 3rem;
+}
+
+.actions .btn{
+width:100%;
+text-align:center;
+}
+
+.sticky{
+display:block;
+position:fixed;
+bottom:15px;
+left:15px;
+right:15px;
+z-index:1000;
+text-align:center;
+background:var(--deep);
+color:#fff;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+<a class="brand" href="index.html">Institut Equilibre</a>
+<a href="index.html">← Retour au site</a>
+</div>
+
+<header class="hero">
+
+<div>
+
+<span class="eyebrow">Noël 2026 · Institut Equilibre</span>
+
+<h1>Le plus beau cadeau est parfois un moment pour soi</h1>
+
+<p>
+Cette année, glissez sous le sapin un cadeau qui fait vraiment du bien :
+un massage, un soin visage ou un rituel bien-être dans un cabinet
+intimiste à Toulouges, près de Perpignan.
+</p>
+
+<div class="actions">
+<a class="btn light big"
+href="achat-bon-cadeau.html"
+target="_blank">
+🎄 Offrir un cadeau de Noël
+</a>
+
+<a class="btn ghost big"
+href="#idees">
+Découvrir les idées cadeaux
+</a>
+</div>
+
+<small>
+Bon cadeau numérique disponible immédiatement même pour les achats de dernière minute.
+</small>
+
+</div>
+
+</header>
+
+<div class="perks">
+
+<ul>
+
+<li>
+<b>Le cadeau qui plaît</b>
+Une attention utile et mémorable.
+</li>
+
+<li>
+<b>Disponible immédiatement</b>
+À commander en ligne et à offrir dans la foulée.
+</li>
+
+<li>
+<b>Valable 12 mois</b>
+Le temps de choisir le moment idéal.
+</li>
+
+<li>
+<b>Expérience sur mesure</b>
+Chaque soin est adapté à la personne.
+</li>
+
+</ul>
+
+</div>
+
+<section class="ideas" id="idees">
+
+<div class="wrap">
+
+<span class="eyebrow">Idées cadeaux de Noël</span>
+
+<h2>Des attentions qui font plaisir à coup sûr</h2>
+
+<p>
+Pour votre maman, votre compagnon, une amie, votre sœur ou une personne qui mérite simplement de prendre du temps pour elle.
+</p>
+
+<div class="grid">
+
+<div class="idea">
+<h3>Massage sur mesure</h3>
+<p>Une heure de détente profonde adaptée aux besoins du moment.</p>
+<div class="price">75 €</div>
+</div>
+
+<div class="idea">
+<h3>Kobido anti-âge</h3>
+<p>Le soin visage emblématique inspiré de la tradition japonaise.</p>
+<div class="price">79 €</div>
+</div>
+
+<div class="idea">
+<h3>Grand rituel signature</h3>
+<p>Une parenthèse exceptionnelle de presque deux heures.</p>
+<div class="price">149 €</div>
+</div>
+
+<div class="idea">
+<h3>Carte cadeau libre</h3>
+<p>Vous choisissez le budget, la personne choisit son soin.</p>
+<div class="price">À partir de 30 €</div>
+</div>
+
+</div>
+
+<p class="note">
+Besoin d'un conseil ? Nous vous aidons à choisir le cadeau idéal.
+</p>
+
+</div>
+
+</section>
+
+<section class="ways">
+
+<div class="wrap">
+
+<span class="eyebrow">Comment offrir ?</span>
+
+<h2>Choisissez votre façon d'offrir</h2>
+
+<div class="grid">
+
+<div class="way main">
+
+<span class="tag">Le plus rapide</span>
+
+<h3>Commande en ligne</h3>
+
+<p>
+Achetez votre bon cadeau de Noël en quelques clics et recevez-le immédiatement.
+</p>
+
+<a class="btn light"
+href="achat-bon-cadeau.html"
+target="_blank">
+Commander maintenant
+</a>
+
+</div>
+
+<div class="way">
+
+<span class="tag">À l'institut</span>
+
+<h3>Retrait sur place</h3>
+
+<p>
+Faites préparer votre cadeau et récupérez-le directement à l'institut.
+</p>
+
+<a class="btn"
+href="https://www.planity.com/institut-equilibre-66350-toulouges"
+target="_blank">
+Prendre rendez-vous
+</a>
+
+</div>
+
+<div class="way">
+
+<span class="tag">Conseil personnalisé</span>
+
+<h3>Une question ?</h3>
+
+<p>
+Nous vous aidons à choisir le soin le plus adapté à la personne.
+</p>
+
+<a class="btn"
+href="mailto:contact@institutequilibre.fr">
+Nous contacter
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="trust">
+
+<div class="wrap">
+
+<img src="images/Massage.webp"
+alt="Massage à l'Institut Equilibre">
+
+<div>
+
+<span class="eyebrow">Un cadeau qui a du sens</span>
+
+<h2>Offrez une expérience dont on se souvient</h2>
+
+<p>
+Les objets s'oublient parfois. Les moments de bien-être restent.
+Dans un cabinet privatisé, calme et chaleureux, chaque soin devient une véritable pause loin du quotidien.
+</p>
+
+<a class="reviews"
+href="https://share.google/BgqpHiEWUVIyXNBQk"
+target="_blank">
+
+<strong>5,0</strong>
+
+<span class="stars">★★★★★</span>
+
+<span>Avis Google</span>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<div class="wrap">
+
+<span class="eyebrow">
+Noël · Détente · Bien-être
+</span>
+
+<h2>Faites plaisir sans vous tromper</h2>
+
+<p>
+Offrez du temps, du calme et un véritable moment de ressourcement.
+Le cadeau idéal à déposer sous le sapin.
+</p>
+
+<a class="btn light big"
+href="achat-bon-cadeau.html"
+target="_blank">
+🎄 Offrir un cadeau de Noël
+</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Institut Equilibre · Toulouges
+</footer>
+
+<a href="achat-bon-cadeau.html"
+target="_blank"
+class="btn sticky">
+🎄 Offrir un cadeau de Noël
+</a>
+
+</body>
+</html>
