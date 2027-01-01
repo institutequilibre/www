@@ -4,10 +4,38 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, follow">
-<meta http-equiv="refresh" content="0;url=https://www.planity.com/institut-equilibre-66350-toulouges?utm_medium=sms&amp;utm_source=sms">
-<title>Redirection | Institut Équilibre</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f7f3ed;color:#2b3836;font:16px/1.6 Arial,sans-serif}main{max-width:34rem;margin:1rem;padding:2rem;background:white;border-radius:18px;text-align:center;box-shadow:0 8px 28px #0001}a{color:#3d5c60;font-weight:bold}</style>
-<script>window.location.replace('https://www.planity.com/institut-equilibre-66350-toulouges?utm_medium=sms&utm_source=sms');</script>
+<title>Votre réservation | Institut Équilibre</title>
+<meta name="description" content="Redirection vers la réservation Institut Équilibre sur Planity.">
+<meta name="theme-color" content="#3d5c60">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#3d5c60;--sage:#80afa9;--cream:#f7f3ed;--ink:#2b3836}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--cream);font:16px/1.6 Inter,Arial,sans-serif;color:var(--ink);display:grid;place-items:center}main{width:min(92%,580px);padding:3rem 2rem;text-align:center;background:#fff;border-radius:22px;box-shadow:0 12px 35px #00000012}.brand{text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;color:var(--deep)}h1{font:500 clamp(2.2rem,6vw,3.4rem)/1.1 'Cormorant Garamond',serif;color:var(--deep);margin:1rem 0}a.button{display:inline-block;margin-top:1rem;background:var(--deep);color:#fff;text-decoration:none;padding:.9rem 1.7rem;border-radius:99px}a.button:focus-visible{outline:3px solid var(--sage);outline-offset:3px}.small{font-size:.86rem;color:#586963}
+</style>
+<!-- Google Tag Manager : le conteneur doit déclencher une balise GA4 autorisée par le consentement. -->
+<script>
+window.dataLayer=window.dataLayer||[];
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PXBTMF7K');
+</script>
 </head>
-<body><main><h1>Institut Équilibre</h1><p>Vous allez être redirigé vers la réservation sur Planity.</p><p>Si rien ne se passe, <a href="https://www.planity.com/institut-equilibre-66350-toulouges?utm_medium=sms&amp;utm_source=sms">cliquez ici pour continuer</a>.</p></main></body>
+<body>
+<main><div class="brand">Institut Équilibre · Toulouges</div><h1>Votre moment de bien-être vous attend</h1><p>Vous allez être redirigé vers notre espace de réservation Planity.</p><a class="button" id="planity" href="https://www.planity.com/institut-equilibre-66350-toulouges">Réserver sur Planity</a><p class="small">Redirection automatique dans environ 2 secondes.</p></main>
+<script>
+(function(){
+  const destination='https://www.planity.com/institut-equilibre-66350-toulouges';
+  const source=new URLSearchParams(window.location.search);
+  const allowed=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  const dest=new URL(destination);
+  for(const key of allowed){const val=source.get(key);if(val && val.length<=150)dest.searchParams.set(key,val);}
+  // Valeurs par défaut si le lien SMS ne porte aucun paramètre.
+  if(!dest.searchParams.has('utm_source'))dest.searchParams.set('utm_source','sms');
+  if(!dest.searchParams.has('utm_medium'))dest.searchParams.set('utm_medium','sms');
+  const link=document.getElementById('planity');link.href=dest.toString();
+  // L'URL /sms et ses UTM restent visibles à GA4 sur notre propre domaine.
+  // La temporisation ne garantit pas une mesure si consentement absent ou suivi bloqué.
+  setTimeout(function(){window.location.replace(dest.toString());},2000);
+})();
+</script>
+</body>
 </html>
