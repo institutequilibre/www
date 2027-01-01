@@ -1,41 +1,10 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, follow">
-<title>Votre réservation | Institut Équilibre</title>
-<meta name="description" content="Redirection vers la réservation Institut Équilibre sur Planity.">
-<meta name="theme-color" content="#3d5c60">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{--deep:#3d5c60;--sage:#80afa9;--cream:#f7f3ed;--ink:#2b3836}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--cream);font:16px/1.6 Inter,Arial,sans-serif;color:var(--ink);display:grid;place-items:center}main{width:min(92%,580px);padding:3rem 2rem;text-align:center;background:#fff;border-radius:22px;box-shadow:0 12px 35px #00000012}.brand{text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;color:var(--deep)}h1{font:500 clamp(2.2rem,6vw,3.4rem)/1.1 'Cormorant Garamond',serif;color:var(--deep);margin:1rem 0}a.button{display:inline-block;margin-top:1rem;background:var(--deep);color:#fff;text-decoration:none;padding:.9rem 1.7rem;border-radius:99px}a.button:focus-visible{outline:3px solid var(--sage);outline-offset:3px}.small{font-size:.86rem;color:#586963}
-</style>
-<!-- Google Tag Manager : le conteneur doit déclencher une balise GA4 autorisée par le consentement. -->
+<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, follow"><title>Réservation | Institut Équilibre</title>
 <script>
-window.dataLayer=window.dataLayer||[];
-(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PXBTMF7K');
-</script>
-</head>
-<body>
-<main><div class="brand">Institut Équilibre · Toulouges</div><h1>Votre moment de bien-être vous attend</h1><p>Vous allez être redirigé vers notre espace de réservation Planity.</p><a class="button" id="planity" href="https://www.planity.com/institut-equilibre-66350-toulouges">Réserver sur Planity</a><p class="small">Redirection automatique dans environ 2 secondes.</p></main>
-<script>
-(function(){
-  const destination='https://www.planity.com/institut-equilibre-66350-toulouges';
-  const source=new URLSearchParams(window.location.search);
-  const allowed=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
-  const dest=new URL(destination);
-  for(const key of allowed){const val=source.get(key);if(val && val.length<=150)dest.searchParams.set(key,val);}
-  // Valeurs par défaut si le lien SMS ne porte aucun paramètre.
-  if(!dest.searchParams.has('utm_source'))dest.searchParams.set('utm_source','sms');
-  if(!dest.searchParams.has('utm_medium'))dest.searchParams.set('utm_medium','sms');
-  const link=document.getElementById('planity');link.href=dest.toString();
-  // L'URL /sms et ses UTM restent visibles à GA4 sur notre propre domaine.
-  // La temporisation ne garantit pas une mesure si consentement absent ou suivi bloqué.
-  setTimeout(function(){window.location.replace(dest.toString());},2000);
-})();
-</script>
-</body>
-</html>
+// Modifier uniquement cette valeur avant chaque campagne SMS.
+const CAMPAGNE = "sms_2027_01";
+const cible = new URL("https://www.institutequilibre.fr/reservation");
+cible.searchParams.set("utm_source", "sms");
+cible.searchParams.set("utm_medium", "sms");
+cible.searchParams.set("utm_campaign", CAMPAGNE);
+window.location.replace(cible.href);
+</script></head><body><p>Redirection vers la réservation… <a id="suite" href="https://www.institutequilibre.fr/reservation?utm_source=sms&amp;utm_medium=sms&amp;utm_campaign=sms_2027_01">Continuer</a></p></body></html>
