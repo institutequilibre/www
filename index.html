@@ -63,6 +63,12 @@ background:linear-gradient(rgba(79,133,125,.8),rgba(61,92,96,.9)),url('https://w
 .hero h1{font-size:clamp(2.4rem,7vw,5rem);margin:.6rem 0 1rem;font-style:italic;font-weight:400}
 .hero p{max-width:540px;margin:0 auto 2rem;font-size:1.1rem}
 .actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn.gift-hero{background:var(--sand);color:var(--deep)}
+.btn.gift-hero:hover{background:#fff;color:var(--deep)}
+.gift-card{padding:clamp(2rem,5vw,3.5rem);border-radius:var(--r);background:var(--sand);text-align:center}
+.gift-card h2{color:var(--deep);margin-bottom:.8rem}
+.gift-card p{max-width:620px;margin:0 auto 1.5rem}
+.gift-card .btn{min-height:48px}
 
 .about{display:grid;gap:3rem;align-items:center}
 @media(min-width:800px){.about{grid-template-columns:1fr 1.3fr}}
@@ -212,15 +218,20 @@ body{
 
 .floating-menu{
  top:85px;
+ max-height:calc(100vh - 170px);
+ overflow-y:auto;
 }
 
  .sticky{display:none}
  section{padding:2.5rem 1rem}
- .hero{min-height:60vh;padding:2.5rem 1rem}
+ .hero{min-height:60vh;padding:5.25rem 1rem 2rem}
  .hero .brand{font-size:.7rem;letter-spacing:.2em}
- .hero h1{font-size:2rem;margin:.5rem 0 .8rem}
- .hero p{font-size:.95rem;margin-bottom:1.3rem}
- .actions .btn{width:100%;text-align:center;padding:.75rem 1rem}
+ .hero h1{font-size:2rem;margin:.5rem 0 .5rem}
+ .hero p{font-size:.92rem;margin-bottom:.75rem}
+ .hero .actions{gap:.65rem}
+ .actions .btn{width:100%;min-height:44px;text-align:center;padding:.65rem 1rem}
+ .gift-card{padding:5rem 1.1rem 2rem}
+ .gift-card .btn{width:100%;text-align:center}
  h2{font-size:1.8rem}
  details{padding:0 1rem}
  summary{font-size:1.15rem;padding:1rem 0}
@@ -234,6 +245,12 @@ body{
  .reviews-txt{align-items:center}
  .cta{width:100%}
  .grid4 a{aspect-ratio:16/10}
+}
+
+@media(max-width:360px){
+ .hero .actions{display:grid;grid-template-columns:1.15fr 1fr;gap:.55rem}
+ .hero .actions .btn{min-height:48px;padding:.5rem .4rem;font-size:.9rem}
+ .hero .actions .btn:nth-child(3){grid-column:1/-1}
 }
 
   /* Conversion */
@@ -320,7 +337,7 @@ body{
     <a href="#prestations">Prestations</a>
     <a href="#mansard">Produits Mansard</a>
     <a href="#esthetique">Esthétique</a>
-    <a href="#entreprise">Entreprise</a>
+    <a href="/massage-assis-entreprise">Entreprise</a>
     <a href="formulaire-contact.html">Nous contacter</a>
     <a href="offrir-bon-cadeau">🎁 Offrir un bon cadeau</a>
     <a href="https://www.planity.com/institut-equilibre-66350-toulouges" target="_blank" rel="noopener" class="btn-menu">Réserver</a>
@@ -334,6 +351,7 @@ body{
     <p>Massages sur mesure à Toulouges, soins du visage, drainage lymphatique Vodder et prestations esthétiques : découvrez nos soins dans un cabinet intimiste.</p>
     <div class="actions">
       <a href="https://www.planity.com/institut-equilibre-66350-toulouges" target="_blank" rel="noopener" class="btn light">Prendre rendez-vous</a>
+      <a href="/offrir-bon-cadeau" class="btn gift-hero">Offrir un bon cadeau</a>
       <a href="#prestations" class="btn ghost">Découvrir les soins</a>
     </div>
     <div class="hero-ratings">
@@ -483,6 +501,15 @@ body{
   </div>
 </section>
 
+<section class="gift">
+  <div class="wrap gift-card">
+    <span class="eyebrow">Bon cadeau</span>
+    <h2>Offrez un moment de bien-être</h2>
+    <p>Massage sur mesure, soin du visage ou rituel du corps : offrez une parenthèse de détente à l'Institut Équilibre de Toulouges.</p>
+    <a class="btn" href="/offrir-bon-cadeau">Découvrir les bons cadeaux</a>
+  </div>
+</section>
+
 <section id="mansard" class="mansard">
   <div class="wrap">
     <div>
@@ -522,7 +549,7 @@ body{
       <div class="card"><h3>Professionnels Naturopôle</h3><p><b>5 %</b> de remise</p></div>
       <div class="card"><h3>Étudiants &amp; demandeurs d'emploi</h3><p><b>10 %</b> de remise</p></div>
     </div>
-    <p style="margin-top:2rem"><a class="btn" href="offrir-bon-cadeau.html">Offrir un bon cadeau</a></p>
+    <p style="margin-top:2rem"><a class="btn" href="/offrir-bon-cadeau">Offrir un bon cadeau</a></p>
   </div>
 </section>
 
